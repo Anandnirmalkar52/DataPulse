@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #040812;
+  --color-navy-900: #080f20;
+  --color-navy-850: #0c162d;
+  --color-navy-800: #111e38;
+  --color-navy-700: #1b2c4e;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-cyan-300: #67e8f9;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: #040812;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(34, 211, 238, 0.25);
+    color: #ecfeff;
+  }
+}
+
+.bg-datapulse-grid {
+  background-image:
+    radial-gradient(circle at 14% 10%, rgba(6, 182, 212, 0.14), transparent 34%),
+    radial-gradient(circle at 86% 6%, rgba(56, 189, 248, 0.1), transparent 30%),
+    radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.05), transparent 40%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: auto, auto, auto, 36px 36px, 36px 36px;
+}
+
+.dp-panel {
+  background: linear-gradient(180deg, rgba(12, 22, 45, 0.88) 0%, rgba(8, 15, 32, 0.92) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(148, 163, 184, 0.08),
+    0 18px 42px rgba(2, 6, 23, 0.55);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040812;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b2c4e;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
